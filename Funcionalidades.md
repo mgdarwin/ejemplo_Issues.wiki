@@ -1,6 +1,6 @@
 ### Funcionalidades GHOST
 
-|Funcionalidad||
+|Funcionalidad|aa|
 |Login||
 |Login||
 |General/Settings||

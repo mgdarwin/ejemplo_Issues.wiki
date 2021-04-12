@@ -1,1 +1,3 @@
-[PE001](https://github.com/mgdarwin/ejemplo_Issues/blob/main/PE001-Login.mp4)
+### Resultado pruebas exploratorias
+
+[Inventario Pruebas Exploratorias](https://github.com/mgdarwin/ejemplo_Issues/blob/main/DARWIN_MORENO_inventario-pruebas-exploratorias.pdf)
